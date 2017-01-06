@@ -5,6 +5,9 @@
  Get-Service -Name "HPCA-*" | Set-Service -StartupType Disabled
  Get-Service -Name "HPCA-*" | Set-Service -Status Stopped
  ```
+### Deleting services from windows that meet a certain name pattern
+
+Use this link [here](https://nandotechnotes.wordpress.com/2011/09/14/powershell-delete-multiple-services-with-one-command/)
 
 ## Restarting service
 ```
@@ -50,7 +53,7 @@ start powershell
 ```
 ## Finding file, doing something like xargs and concatanation of files
 ```
-Get-Content files.* | Set-Content newfile.fileŒ
+Get-Content files.* | Set-Content newfile.file√é
 cat example*.txt | sc allexamples.txt
 Get-ChildItem -include "HPCA802_[0-9][0-9]_update_central_sa.sql" -recurse -name | ForEach-Object {Get-Content $_ | Set-Content finalOutput.sql}
 ```
