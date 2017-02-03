@@ -28,6 +28,10 @@ Get-ChildItem -recurse | Select-String -pattern "dummy" | group path | select na
 ```
 New-Item -ItemType file example.txt
 ```
+Creating files in multiple directories and forcing the directory creation if it does not exists.
+```
+New-Item -Type file -Force -path  .\ea\resources\home\empty_file, .\livearchive\resources\home\empty_file, .\platform\jobengine2\resources\home\empty_file
+```
 ## redirecting output to a file
 ```
 $ErrorActionPreference="SilentlyContinue"
