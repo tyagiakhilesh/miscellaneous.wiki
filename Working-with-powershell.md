@@ -14,11 +14,14 @@ Use this link [here](https://nandotechnotes.wordpress.com/2011/09/14/powershell-
 Restart-Service  -name
 ```
 
-## tail equivlant 
+## tail equivlanet 
 ```
 Get-Content -Path .\Logs\SystemManager.log -Wait
 ```
-
+## Which equivalent 
+```
+get-command
+```
 ## Grep equivalent
 ```
 select-string .\*.* -pattern "evildoer"
