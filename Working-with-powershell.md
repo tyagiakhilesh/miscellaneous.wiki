@@ -24,7 +24,10 @@ Get-Content -Path .\Logs\SystemManager.log -Wait
 select-string .\*.* -pattern "evildoer"
 Get-ChildItem -recurse | Select-String -pattern "dummy" | group path | select name
 ```
-
+## Touch equivalent
+```
+New-Item -ItemType file example.txt
+```
 ## redirecting output to a file
 ```
 $ErrorActionPreference="SilentlyContinue"
