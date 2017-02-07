@@ -11,6 +11,7 @@
     * [[Vmware internet not working issue]]
     * [[MSSQL Random Notes]]
   * **Linux**
+    * [[Authentication required to create a color managed device]]
     * **Bash**
       * [[Alias having quotes in command]]
     * [[Journalctl utility]]
