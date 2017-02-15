@@ -30,3 +30,5 @@
     * [[MSSQL Random Notes]]
   * **Work Project Specific**
     * [[Deploy Commands]]
+  * **Networking in general**
+    * [[Not able to serve pages via localhost or 127.0.0.1]]
