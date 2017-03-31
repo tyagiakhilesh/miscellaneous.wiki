@@ -15,6 +15,7 @@
     * [[Authentication required to create a color managed device]]
     * **Bash**
       * [[Alias having quotes in command]]
+      * [[Listing directories in tree view in linux]]
     * [[Journalctl utility]]
     * [[Find and regex]]
     * [[docker/windows mount/iptables/sed/jenkins]]
