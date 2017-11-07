@@ -5,7 +5,7 @@
  Get-Service -Name "XYZ-*" | Set-Service -StartupType Disabled
  Get-Service -Name "XYZ-*" | Set-Service -Status Stopped
  Stop-Service -Name 'XYZ*' -Force
- Start-Service -Name 'XYZ*' -Force
+ Start-Service -Name 'XYZ*'
  ```
 
 ### Deleting services from windows that meet a certain name pattern
