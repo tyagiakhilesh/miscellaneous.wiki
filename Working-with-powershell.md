@@ -1,10 +1,17 @@
 ## Working with services
 
 ```
- Get-Service -Name "HPCA-*" | Sort-Object status
- Get-Service -Name "HPCA-*" | Set-Service -StartupType Disabled
- Get-Service -Name "HPCA-*" | Set-Service -Status Stopped
+ Get-Service -Name "XYZ-*" | Sort-Object status
+ Get-Service -Name "XYZ-*" | Set-Service -StartupType Disabled
+ Get-Service -Name "XYZ-*" | Set-Service -Status Stopped
  ```
+
+Using stop-service cmdlet.
+
+```
+Stop-Service -Name 'XYZ*' -Force
+```
+
 ### Deleting services from windows that meet a certain name pattern
 
 Use this link [here](https://nandotechnotes.wordpress.com/2011/09/14/powershell-delete-multiple-services-with-one-command/)
