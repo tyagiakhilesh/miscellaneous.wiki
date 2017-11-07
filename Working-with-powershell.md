@@ -4,13 +4,9 @@
  Get-Service -Name "XYZ-*" | Sort-Object status
  Get-Service -Name "XYZ-*" | Set-Service -StartupType Disabled
  Get-Service -Name "XYZ-*" | Set-Service -Status Stopped
+ Stop-Service -Name 'XYZ*' -Force
+ Start-Service -Name 'XYZ*' -Force
  ```
-
-Using stop-service cmdlet.
-
-```
-Stop-Service -Name 'XYZ*' -Force
-```
 
 ### Deleting services from windows that meet a certain name pattern
 
