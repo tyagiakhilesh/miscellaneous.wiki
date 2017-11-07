@@ -15,6 +15,9 @@ Stop-Service -Name 'XYZ*' -Force
 ### Deleting services from windows that meet a certain name pattern
 
 Use this link [here](https://nandotechnotes.wordpress.com/2011/09/14/powershell-delete-multiple-services-with-one-command/)
+```
+gwmi win32_service -filter "name like 'WindowsService%'" | ForEach-Object {$_.delete()}
+```
 
 ## Restarting service
 ```
