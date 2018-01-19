@@ -84,3 +84,12 @@ Get-ChildItem -include "HPCA802_[0-9][0-9]_update_central_sa.sql" -recurse  | fo
 ```
  Get-ChildItem -include "HPCA802_[0-9][0-9]_update_central_sa.sql" -recurse -name | ForEach-Object {Get-Content $_ | Measure-Object -Line}
 ```
+## Killing process from cmdlet
+```
+Stop-Process -Confirm -Passthru -Name '<service Name>'
+
+## Showing all devices/drives in powershell
+```
+GDR -PSProvider 'FileSystem'
+```
+```
